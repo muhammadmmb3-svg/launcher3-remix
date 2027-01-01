@@ -194,8 +194,19 @@ fun PreferencesDashboard(
             )
 
             PreferenceCategory(
-                label = stringResource(R.string.glass_blur_label),
-                description = stringResource(R.string.glass_blur_description),
+                label = "Dynamic Wallpaper",
+                description = "Magic Portrait, 30 M3 shapes & pop-out",
+                iconResource = R.drawable.ic_glass_blur,
+                onNavigate = {
+                    context.startActivity(
+                        android.content.Intent(
+                            context,
+                            app.lawnchair.dynamicwall.DynamicWallpaperActivity::class.java,
+                        ),
+                    )
+                },
+                isSelected = false,
+            )
                 iconResource = R.drawable.ic_glass_blur,
                 onNavigate = { onNavigate(GlassBlur) },
                 isSelected = currentRoute is GlassBlur,
