@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark origami paper-plane silhouette matching Launcher3 / Lawnchair mark on pure white bg -->
+    <path
+        android:fillColor="#111318"
+        android:pathData="M24,57 L82,28 L60,82 L50,62 Z" />
+    <path
+        android:fillColor="#3A4050"
+        android:pathData="M50,62 L82,28 L55,66 Z" />
+</vector>
