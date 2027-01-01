@@ -207,10 +207,6 @@ fun PreferencesDashboard(
                 },
                 isSelected = false,
             )
-                iconResource = R.drawable.ic_glass_blur,
-                onNavigate = { onNavigate(GlassBlur) },
-                isSelected = currentRoute is GlassBlur,
-            )
             PreferenceCategory(
                 label = stringResource(id = R.string.gestures_label),
                 description = stringResource(R.string.gestures_description),
