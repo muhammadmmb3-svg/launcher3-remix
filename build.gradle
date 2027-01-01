@@ -231,7 +231,7 @@ android {
 
         debug {
             applicationIdSuffix = ".debug"
-            resValue("string", "derived_app_name", "Lawnchair (Debug)")
+            resValue("string", "derived_app_name", "Launcher3 (REMIX) (Debug)")
 
             manifestPlaceholders.quickstepMinSdk = "0"
             manifestPlaceholders.quickstepMaxSdk = "100000"
@@ -240,7 +240,7 @@ android {
         }
 
         release {
-            resValue("string", "derived_app_name", "Lawnchair")
+            resValue("string", "derived_app_name", "Launcher3 (REMIX)")
             minifyEnabled = true
             shrinkResources = true
             pseudoLocalesEnabled = false
@@ -271,17 +271,17 @@ android {
         }
 
         github {
-            applicationId = 'app.lawnchair'
+            applicationId = 'com.pulsem3.launcher3remix'
             dimension = "channel"
         }
 
         nightly {
-            applicationId = 'app.lawnchair.nightly'
+            applicationId = 'com.pulsem3.launcher3remix.nightly'
             dimension = "channel"
         }
 
         play {
-            applicationId = "app.lawnchair.play"
+            applicationId = "com.pulsem3.launcher3remix.play"
             dimension = "channel"
             isDefault = true
         }
