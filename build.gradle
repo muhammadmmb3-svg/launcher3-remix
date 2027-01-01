@@ -231,7 +231,7 @@ android {
 
         debug {
             applicationIdSuffix = ".debug"
-            resValue("string", "derived_app_name", "Launcher3 (REMIX) (Debug)")
+            resValue("string", "derived_app_name", "The Perfect Launcher3 (Debug)")
 
             manifestPlaceholders.quickstepMinSdk = "0"
             manifestPlaceholders.quickstepMaxSdk = "100000"
@@ -240,7 +240,7 @@ android {
         }
 
         release {
-            resValue("string", "derived_app_name", "Launcher3 (REMIX)")
+            resValue("string", "derived_app_name", "The Perfect Launcher3")
             minifyEnabled = true
             shrinkResources = true
             pseudoLocalesEnabled = false
